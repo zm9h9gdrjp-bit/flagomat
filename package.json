@@ -1,0 +1,9 @@
+{
+  "name": "notenfinder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Noten lesen üben: Note im Violin- oder Bassschlüssel erkennen und auf der Klaviatur tippen.",
+  "scripts": {
+    "start": "npx --yes serve -l 8080 ."
+  }
+}

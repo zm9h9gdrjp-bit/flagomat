@@ -1,0 +1,18 @@
+{
+  "name": "Notenfinder",
+  "short_name": "Notenfinder",
+  "description": "Noten lesen üben: Note im Violin- oder Bassschlüssel erkennen und die passende Taste auf der Klaviatur tippen.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E9ECEF",
+  "theme_color": "#7E1F2C",
+  "categories": ["education", "music"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
